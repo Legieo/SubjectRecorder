@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">被试信息采集</string>
+
+    <string name="title_list">被试信息管理</string>
+    <string name="title_edit_new">新增被试</string>
+    <string name="title_edit">编辑被试</string>
+    <string name="title_detail">被试详情</string>
+
+    <string name="hint_search">搜索姓名 / 编号 / 学校</string>
+    <string name="empty_list">还没有被试记录\n点击右下角按钮新增</string>
+
+    <string name="action_new">新增被试</string>
+    <string name="action_back">返回</string>
+    <string name="action_save">保存</string>
+    <string name="action_edit">编辑资料</string>
+    <string name="action_delete">删除</string>
+    <string name="action_export_all">导出全部</string>
+    <string name="action_export_one">导出本人</string>
+    <string name="action_capture">去采集</string>
+
+    <string name="label_code">被试编号</string>
+    <string name="label_name">姓名</string>
+    <string name="label_gender">性别</string>
+    <string name="label_birth">出生日期</string>
+    <string name="label_age">年龄</string>
+    <string name="label_school">学校</string>
+    <string name="label_grade">年级</string>
+    <string name="label_student_no">学号</string>
+    <string name="label_phone">联系电话</string>
+    <string name="label_vision">视力情况</string>
+    <string name="label_glasses">眼镜情况</string>
+    <string name="label_notes">备注</string>
+
+    <string name="media_face">人脸照</string>
+    <string name="media_material">资料照</string>
+    <string name="media_scene">现场照</string>
+    <string name="media_video">现场录像</string>
+
+    <string name="not_captured">未采集</string>
+    <string name="captured">已采集</string>
+
+    <string name="capture_photo">拍照</string>
+    <string name="capture_video">录像</string>
+    <string name="capture_switch_camera">切换镜头</string>
+    <string name="capture_shutter">拍摄</string>
+    <string name="capture_start">开始录制</string>
+    <string name="capture_stop">停止录制</string>
+
+    <string name="toast_saved">已保存</string>
+    <string name="toast_saved_next">已保存，请采集人脸照</string>
+    <string name="toast_deleted">已删除</string>
+    <string name="toast_name_required">请填写姓名</string>
+    <string name="toast_code_duplicated">该编号已存在，请修改</string>
+    <string name="toast_camera_denied">需要相机权限才能继续</string>
+    <string name="toast_audio_denied">未获得麦克风权限，录像将不带声音</string>
+    <string name="toast_capture_failed">采集失败</string>
+</resources>
